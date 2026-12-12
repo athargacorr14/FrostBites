@@ -1,0 +1,2 @@
+# FrostBites
+Frontend demo. Node 22 recommended. Run `npm install`, `npm run dev`, `npm run build`. Vercel: Vite, output dist. Demo customer@frostbites.test / Demo1234. All data resets on reload. No real payment. Local original SVG illustrations, not photography. Implementation is a prototype: not all PRD acceptance criteria are complete; checkout recipient snapshot, voucher persistence, detailed seed metadata, review aggregates, URL debounce, full automated tests and accessibility audit remain. No production security.

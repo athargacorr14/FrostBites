@@ -1,0 +1,554 @@
+[
+  {
+    "id": "0",
+    "name": "Chicken Original",
+    "category": "Nugget",
+    "price": 18000,
+    "sale": 13000,
+    "stock": 12,
+    "weight": 250,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.5,
+    "components": [
+      "0"
+    ]
+  },
+  {
+    "id": "1",
+    "name": "Crispy Chicken",
+    "category": "Nugget",
+    "price": 39000,
+    "sale": 0,
+    "stock": 13,
+    "weight": 350,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.6,
+    "components": [
+      "1"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Cheese Nugget",
+    "category": "Nugget",
+    "price": 60000,
+    "sale": 0,
+    "stock": 14,
+    "weight": 450,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.7,
+    "components": [
+      "2"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Spicy Nugget",
+    "category": "Nugget",
+    "price": 81000,
+    "sale": 76000,
+    "stock": 15,
+    "weight": 550,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.8,
+    "components": [
+      "3"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Beef Original",
+    "category": "Sosis",
+    "price": 30000,
+    "sale": 0,
+    "stock": 16,
+    "weight": 250,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.5,
+    "components": [
+      "4"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Chicken Sausage",
+    "category": "Sosis",
+    "price": 51000,
+    "sale": 0,
+    "stock": 17,
+    "weight": 350,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.6,
+    "components": [
+      "5"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Bratwurst",
+    "category": "Sosis",
+    "price": 72000,
+    "sale": 67000,
+    "stock": 18,
+    "weight": 450,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.7,
+    "components": [
+      "6"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Smoked Sausage",
+    "category": "Sosis",
+    "price": 21000,
+    "sale": 0,
+    "stock": 19,
+    "weight": 550,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.8,
+    "components": [
+      "7"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Siomay Ayam",
+    "category": "Dimsum",
+    "price": 42000,
+    "sale": 0,
+    "stock": 20,
+    "weight": 250,
+    "image": "https://images.unsplash.com/photo-1651399436026-3ca4088b3d6e?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.5,
+    "components": [
+      "8"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Hakau Udang",
+    "category": "Dimsum",
+    "price": 63000,
+    "sale": 58000,
+    "stock": 12,
+    "weight": 350,
+    "image": "https://images.unsplash.com/photo-1651399436026-3ca4088b3d6e?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.6,
+    "components": [
+      "9"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Gyoza",
+    "category": "Dimsum",
+    "price": 84000,
+    "sale": 0,
+    "stock": 13,
+    "weight": 450,
+    "image": "https://images.unsplash.com/photo-1651399436026-3ca4088b3d6e?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.7,
+    "components": [
+      "10"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Dimsum Keju",
+    "category": "Dimsum",
+    "price": 33000,
+    "sale": 0,
+    "stock": 14,
+    "weight": 550,
+    "image": "https://images.unsplash.com/photo-1651399436026-3ca4088b3d6e?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.8,
+    "components": [
+      "11"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Bakso Sapi",
+    "category": "Bakso",
+    "price": 54000,
+    "sale": 49000,
+    "stock": 0,
+    "weight": 250,
+    "image": "https://images.unsplash.com/photo-1651399436026-3ca4088b3d6e?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.5,
+    "components": [
+      "12"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Bakso Ayam",
+    "category": "Bakso",
+    "price": 75000,
+    "sale": 0,
+    "stock": 16,
+    "weight": 350,
+    "image": "https://images.unsplash.com/photo-1651399436026-3ca4088b3d6e?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.6,
+    "components": [
+      "13"
+    ]
+  },
+  {
+    "id": "14",
+    "name": "Bakso Ikan",
+    "category": "Bakso",
+    "price": 24000,
+    "sale": 0,
+    "stock": 17,
+    "weight": 450,
+    "image": "https://images.unsplash.com/photo-1651399436026-3ca4088b3d6e?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.7,
+    "components": [
+      "14"
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Bakso Urat",
+    "category": "Bakso",
+    "price": 45000,
+    "sale": 40000,
+    "stock": 18,
+    "weight": 550,
+    "image": "https://images.unsplash.com/photo-1651399436026-3ca4088b3d6e?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.8,
+    "components": [
+      "15"
+    ]
+  },
+  {
+    "id": "16",
+    "name": "Udang Kupas",
+    "category": "Seafood",
+    "price": 66000,
+    "sale": 0,
+    "stock": 19,
+    "weight": 250,
+    "image": "https://images.unsplash.com/photo-1643968751074-de4434b26edd?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.5,
+    "components": [
+      "16"
+    ]
+  },
+  {
+    "id": "17",
+    "name": "Fillet Dori",
+    "category": "Seafood",
+    "price": 87000,
+    "sale": 0,
+    "stock": 20,
+    "weight": 350,
+    "image": "https://images.unsplash.com/photo-1643968751074-de4434b26edd?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.6,
+    "components": [
+      "17"
+    ]
+  },
+  {
+    "id": "18",
+    "name": "Cumi Ring",
+    "category": "Seafood",
+    "price": 36000,
+    "sale": 31000,
+    "stock": 12,
+    "weight": 450,
+    "image": "https://images.unsplash.com/photo-1643968751074-de4434b26edd?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.7,
+    "components": [
+      "18"
+    ]
+  },
+  {
+    "id": "19",
+    "name": "Fish Stick",
+    "category": "Seafood",
+    "price": 57000,
+    "sale": 0,
+    "stock": 13,
+    "weight": 550,
+    "image": "https://images.unsplash.com/photo-1643968751074-de4434b26edd?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.8,
+    "components": [
+      "19"
+    ]
+  },
+  {
+    "id": "20",
+    "name": "French Fries",
+    "category": "Kentang & Camilan",
+    "price": 78000,
+    "sale": 0,
+    "stock": 14,
+    "weight": 250,
+    "image": "https://images.unsplash.com/photo-1717588874169-da2ba5ec3ec2?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.5,
+    "components": [
+      "20"
+    ]
+  },
+  {
+    "id": "21",
+    "name": "Potato Wedges",
+    "category": "Kentang & Camilan",
+    "price": 27000,
+    "sale": 22000,
+    "stock": 15,
+    "weight": 350,
+    "image": "https://images.unsplash.com/photo-1717588874169-da2ba5ec3ec2?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.6,
+    "components": [
+      "21"
+    ]
+  },
+  {
+    "id": "22",
+    "name": "Hash Brown",
+    "category": "Kentang & Camilan",
+    "price": 48000,
+    "sale": 0,
+    "stock": 16,
+    "weight": 450,
+    "image": "https://images.unsplash.com/photo-1717588874169-da2ba5ec3ec2?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.7,
+    "components": [
+      "22"
+    ]
+  },
+  {
+    "id": "23",
+    "name": "Cireng",
+    "category": "Kentang & Camilan",
+    "price": 69000,
+    "sale": 0,
+    "stock": 17,
+    "weight": 550,
+    "image": "https://images.unsplash.com/photo-1717588874169-da2ba5ec3ec2?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.8,
+    "components": [
+      "23"
+    ]
+  },
+  {
+    "id": "24",
+    "name": "Beef Slice",
+    "category": "Daging Beku",
+    "price": 18000,
+    "sale": 13000,
+    "stock": 18,
+    "weight": 250,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.5,
+    "components": [
+      "24"
+    ]
+  },
+  {
+    "id": "25",
+    "name": "Chicken Breast",
+    "category": "Daging Beku",
+    "price": 39000,
+    "sale": 0,
+    "stock": 0,
+    "weight": 350,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.6,
+    "components": [
+      "25"
+    ]
+  },
+  {
+    "id": "26",
+    "name": "Beef Patty",
+    "category": "Daging Beku",
+    "price": 60000,
+    "sale": 0,
+    "stock": 20,
+    "weight": 450,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.7,
+    "components": [
+      "26"
+    ]
+  },
+  {
+    "id": "27",
+    "name": "Minced Beef",
+    "category": "Daging Beku",
+    "price": 81000,
+    "sale": 76000,
+    "stock": 12,
+    "weight": 550,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.8,
+    "components": [
+      "27"
+    ]
+  },
+  {
+    "id": "28",
+    "name": "Chicken Katsu",
+    "category": "Ready to Cook",
+    "price": 30000,
+    "sale": 0,
+    "stock": 13,
+    "weight": 250,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.5,
+    "components": [
+      "28"
+    ]
+  },
+  {
+    "id": "29",
+    "name": "Karaage",
+    "category": "Ready to Cook",
+    "price": 51000,
+    "sale": 0,
+    "stock": 14,
+    "weight": 350,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.6,
+    "components": [
+      "29"
+    ]
+  },
+  {
+    "id": "30",
+    "name": "Chicken Teriyaki",
+    "category": "Ready to Cook",
+    "price": 72000,
+    "sale": 67000,
+    "stock": 15,
+    "weight": 450,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.7,
+    "components": [
+      "30"
+    ]
+  },
+  {
+    "id": "31",
+    "name": "Beef Bulgogi",
+    "category": "Ready to Cook",
+    "price": 21000,
+    "sale": 0,
+    "stock": 16,
+    "weight": 550,
+    "image": "https://images.unsplash.com/photo-1761545832737-bc8d52aa2001?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.8,
+    "components": [
+      "31"
+    ]
+  },
+  {
+    "id": "32",
+    "name": "Vanilla Ice Cream",
+    "category": "Dessert & Es Krim",
+    "price": 42000,
+    "sale": 0,
+    "stock": 17,
+    "weight": 250,
+    "image": "https://images.unsplash.com/photo-1774921677518-75af322635db?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.5,
+    "components": [
+      "32"
+    ]
+  },
+  {
+    "id": "33",
+    "name": "Chocolate Ice Cream",
+    "category": "Dessert & Es Krim",
+    "price": 63000,
+    "sale": 58000,
+    "stock": 18,
+    "weight": 350,
+    "image": "https://images.unsplash.com/photo-1774921677518-75af322635db?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.6,
+    "components": [
+      "33"
+    ]
+  },
+  {
+    "id": "34",
+    "name": "Mochi",
+    "category": "Dessert & Es Krim",
+    "price": 84000,
+    "sale": 0,
+    "stock": 19,
+    "weight": 450,
+    "image": "https://images.unsplash.com/photo-1774921677518-75af322635db?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.7,
+    "components": [
+      "34"
+    ]
+  },
+  {
+    "id": "35",
+    "name": "Frozen Waffle",
+    "category": "Dessert & Es Krim",
+    "price": 33000,
+    "sale": 0,
+    "stock": 20,
+    "weight": 550,
+    "image": "https://images.unsplash.com/photo-1774921677518-75af322635db?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.8,
+    "components": [
+      "35"
+    ]
+  },
+  {
+    "id": "b0",
+    "name": "Paket Anak",
+    "category": "Bundle",
+    "price": 114000,
+    "sale": 0,
+    "stock": 99,
+    "weight": 900,
+    "image": "https://images.unsplash.com/photo-1717588874169-da2ba5ec3ec2?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.9,
+    "components": [
+      "0",
+      "4",
+      "20"
+    ]
+  },
+  {
+    "id": "b1",
+    "name": "Paket BBQ",
+    "category": "Bundle",
+    "price": 117000,
+    "sale": 0,
+    "stock": 99,
+    "weight": 900,
+    "image": "https://images.unsplash.com/photo-1717588874169-da2ba5ec3ec2?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.9,
+    "components": [
+      "5",
+      "24",
+      "26"
+    ]
+  },
+  {
+    "id": "b2",
+    "name": "Paket Dimsum",
+    "category": "Bundle",
+    "price": 177000,
+    "sale": 0,
+    "stock": 99,
+    "weight": 900,
+    "image": "https://images.unsplash.com/photo-1717588874169-da2ba5ec3ec2?auto=format&fit=crop&w=900&q=85",
+    "rating": 4.9,
+    "components": [
+      "8",
+      "9",
+      "10"
+    ]
+  }
+]
